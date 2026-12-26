@@ -1,0 +1,3 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Lista de tarefas</title>
+<h1>Lista de tarefas</h1><input id="t" placeholder="Nova tarefa"><button onclick="add()">Adicionar</button><ul id="lista"></ul>
+<script>function add(){let li=document.createElement('li');li.textContent=document.getElementById('t').value;document.getElementById('lista').appendChild(li)}</script></html>
