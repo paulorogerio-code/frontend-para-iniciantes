@@ -1,13 +1,5 @@
-# Lista Tarefas
+# Lista de tarefas
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Abra o `index.html`, adicione tarefas, marque como concluídas e tente quebrar a página com texto muito longo ou campo vazio.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+O desafio é melhorar uma coisa de cada vez: impedir tarefa vazia, permitir apagar e deixar claro o que já foi feito.
