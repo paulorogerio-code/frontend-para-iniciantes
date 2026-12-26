@@ -1,20 +1,7 @@
 # Frontend para iniciantes
 
-HTML, CSS e JavaScript com projetos visuais e acessíveis.
+Aqui ficam projetos visuais pequenos, feitos para o aluno alterar e ver o resultado na hora: página pessoal, lista de tarefas e um buscador de lugares.
 
-## Para quem é
-Alunos do ensino médio técnico em Desenvolvimento de Sistemas e professores que querem material em português.
+Minha preocupação é que ele entenda o que cada parte faz. HTML organiza, CSS apresenta e JavaScript reage ao que o usuário faz. Quando essas três coisas se misturam sem critério, o código vira uma bagunça difícil de corrigir.
 
-## Como usar em aula
-1. Comece pelo conceito em linguagem simples.
-2. Mostre um exemplo pequeno funcionando.
-3. Peça uma alteração guiada.
-4. Feche com desafio e explicação do aluno.
-
-## Trilhas iniciais
-- `site-pessoal/`
-- `lista-tarefas/`
-- `buscador-lugares/`
-
-## Critério de qualidade
-Código testado, README claro, sem dados pessoais de alunos e sem promessas exageradas.
+Os exemplos ainda vão crescer. Prefiro poucos projetos compreensíveis a uma pasta cheia de modelos copiados.
