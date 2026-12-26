@@ -1,13 +1,5 @@
-# Buscador Lugares
+# Buscador de lugares
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+A proposta é montar uma busca simples de lugares da cidade: escola, biblioteca, parque, museu ou outro ponto que a turma conheça.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Comece com poucos lugares cadastrados no próprio código. Antes de pensar em mapa ou API, faça a busca funcionar e trate o caso de não encontrar nada.
