@@ -1,13 +1,5 @@
-# Site Pessoal
+# Site pessoal
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Faça uma página sobre você sem copiar um modelo pronto. Nome, uma foto ou ilustração permitida, interesses e um projeto de que você tenha orgulho já bastam para começar.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Cuide da leitura no celular. Página bonita no computador e quebrada no telefone ainda está quebrada.
